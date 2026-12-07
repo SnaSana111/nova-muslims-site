@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | NOVA Muslims</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="javascript.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+      <a href="nova.html" class="logo">NOVA MUSLIMS</a>
+      <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="event.html">Events</a></li>
+          <li><a href="ourStory.html">Our Story</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+          <li><a href="sponsor.html">Sponsor An Event</a></li>
+
+      </ul>
+  </nav>
+
+  <header class="banner-container">
+    <img src="nova-muslims-header.svg" alt="NOVA Muslims Banner" >
+  </header>
+
+  <div class="container">
+      <div class="contact-wrapper">
+          <h1 id="ContactForm" class="text-center mb-4">Get in touch with us!</h1>
+          
+          <div id="outputMessage"></div>
+
+          <form>
+              <div class="mb-3">
+                  <label for="name" class="form-label">Your Name:</label>
+                  <input type="text" class="form-control" id="name" placeholder="Enter your name">
+              </div>
+              
+              <div class="mb-3">
+                  <label for="phone" class="form-label">Phone Number:</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+              </div>
+
+              <div class="mb-3">
+                  <label for="email" class="form-label">Email Address:</label>
+                  <input type="email" class="form-control" id="email" placeholder="Enter your email">
+              </div>
+
+              <div class="mb-4">
+                  <label for="message" class="form-label">Message:</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Enter your message"></textarea>
+              </div>
+
+              <!-- type="button" prevents page reload -->
+              <button type="button" class="btn btn-brand" onclick="resetScreen();">Submit Message</button>
+          </form>
+      </div>
+  </div>
+
+  <footer class="footer">
+      <p>&copy; 2026 NOVA MUSLIMS. All rights reserved. | novamuslims1@gmail.com</p>
+  </footer>
+
+</body>
+</html>
